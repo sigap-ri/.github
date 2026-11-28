@@ -1,0 +1,40 @@
+name: ✨ Fitur / Task
+description: Tiket untuk fitur baru atau pekerjaan yang perlu dikerjakan
+title: "[Feat] "
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Android
+        - API (NestJS)
+        - AI
+        - Lainnya
+    validations:
+      required: true
+  - type: textarea
+    id: deskripsi
+    attributes:
+      label: Deskripsi
+      description: Apa yang mau dibuat dan kenapa?
+      placeholder: "Contoh: Endpoint POST /reports untuk membuat laporan kejadian baru"
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Kriteria selesai
+      description: Kapan tiket ini dianggap selesai?
+      value: |
+        - [ ] 
+        - [ ] 
+    validations:
+      required: true
+  - type: textarea
+    id: dependensi
+    attributes:
+      label: Bergantung pada
+      description: Tiket lain yang harus selesai dulu (opsional)
+      placeholder: "Contoh: sigap-ri/sigap-api#3"
