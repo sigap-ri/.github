@@ -2,6 +2,7 @@ name: ✨ Fitur / Task
 description: Tiket untuk fitur baru atau pekerjaan yang perlu dikerjakan
 title: "[Feat] "
 labels: ["enhancement"]
+projects: ["sigap-ri/1"]
 body:
   - type: dropdown
     id: area
