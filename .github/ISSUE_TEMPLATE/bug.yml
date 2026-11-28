@@ -1,0 +1,44 @@
+name: 🐞 Bug
+description: Laporkan sesuatu yang error atau tidak berjalan semestinya
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Android
+        - API (NestJS)
+        - AI
+        - Lainnya
+    validations:
+      required: true
+  - type: textarea
+    id: masalah
+    attributes:
+      label: Apa yang terjadi?
+      placeholder: "Contoh: App force close saat tombol Kirim Laporan ditekan"
+    validations:
+      required: true
+  - type: textarea
+    id: langkah
+    attributes:
+      label: Langkah untuk mereproduksi
+      value: |
+        1. 
+        2. 
+        3. 
+    validations:
+      required: true
+  - type: textarea
+    id: harapan
+    attributes:
+      label: Seharusnya bagaimana?
+    validations:
+      required: true
+  - type: textarea
+    id: bukti
+    attributes:
+      label: Screenshot / log error
+      description: Tempel screenshot atau log (Logcat / terminal) kalau ada
