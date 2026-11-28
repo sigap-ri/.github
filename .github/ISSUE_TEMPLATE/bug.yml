@@ -2,6 +2,7 @@ name: 🐞 Bug
 description: Laporkan sesuatu yang error atau tidak berjalan semestinya
 title: "[Bug] "
 labels: ["bug"]
+projects: ["sigap-ri/1"]
 body:
   - type: dropdown
     id: area
